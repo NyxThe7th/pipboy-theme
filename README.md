@@ -29,3 +29,7 @@ Use one theme at a time. If another theme mod is also installed, the later one w
 ## Tuning
 
 Colors, text size, scanlines and the screen border live in `hooks/register.tsx`: the `style` block sets text size and message boxes, `SCENE` draws the scanlines and border, and the `makeColors` block sets the palette.
+
+## License
+
+MIT License, Copyright (c) 2026 Nicholas James Dellinger. See [LICENSE](LICENSE).
