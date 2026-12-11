@@ -1,0 +1,5 @@
+{
+  "name": "pipboy-theme",
+  "owner": { "name": "Nicholas James Dellinger" },
+  "plugins": [{ "name": "pipboy", "source": "./" }]
+}
