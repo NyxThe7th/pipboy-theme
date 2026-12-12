@@ -13,11 +13,11 @@ const { theme, problems } = makeColors({
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#010801',
+        'surface-0': '#000000',
         'surface-1': '#031203',
         'surface-2': '#051a05',
         'surface-3': '#07220a',
-        'text-primary': '#7dff80',
+        'text-primary': '#14ff17',
         'text-secondary': '#3fdc43',
         'text-muted': '#2fbf33',
       },
@@ -47,10 +47,10 @@ const GROUND: ThemeSetArgs = {
 }
 
 const STYLE: ThemeSetArgs['style'] = {
-  Text: { fontFamily: ['mono'], fontSize: 19, lineHeight: 30 },
-  Heading: { fontFamily: ['mono'], fontSize: 24, lineHeight: 34, color: GREEN },
+  Text: { fontFamily: ['mono'], fontSize: 19, lineHeight: 30, fontWeight: 'bold' },
+  Heading: { fontFamily: ['mono'], fontSize: 24, lineHeight: 34, color: GREEN, fontWeight: 'bold' },
   UserMessage: {
-    color: '#b8ffba',
+    color: GREEN,
     backgroundColor: '#010a01',
     borderColor: '#1a8a1d',
     borderWidth: 1,
@@ -58,7 +58,7 @@ const STYLE: ThemeSetArgs['style'] = {
     padding: 12,
   },
   AssistantMessage: {
-    color: '#5fdc62',
+    color: GREEN,
     backgroundColor: '#000000',
     borderColor: '#0f5a11',
     borderWidth: 1,

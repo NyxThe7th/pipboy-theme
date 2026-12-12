@@ -26,6 +26,12 @@ In the desktop app, where `/plugin` does not run, use the shell command above. A
 
 Use one theme at a time. If another theme mod is also installed, the later one wins.
 
+## Progress bar overlay (optional, Windows)
+
+`overlay/progress_overlay.ps1` is a small always-on-top progress bar in the same bright green (`#14FF17`) on black, bold 18 pt. It stays above other windows without taking focus, remembers where you drag it, and shows "progress: idle" when nothing is running. It is separate from the theme and not part of the plugin.
+
+Run it with `pwsh -NoProfile -WindowStyle Hidden -File overlay/progress_overlay.ps1`. To feed it, write one line `label,done,total` to a file in `overlay/progress/` (for example `Build,3,10`), or print `tested a/b` lines to a `.log` in `overlay/logs/`. If a second screen is connected it starts there.
+
 ## Tuning
 
 Colors, text size, scanlines and the screen border live in `hooks/register.tsx`: the `style` block sets text size and message boxes, `SCENE` draws the scanlines and border, and the `makeColors` block sets the palette.
